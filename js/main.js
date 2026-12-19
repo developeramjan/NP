@@ -564,7 +564,7 @@
   }
 
   /* ---------- Contact form → opens mail app ---------- */
-  const contactEmail = (cfg && cfg.contact && cfg.contact.email) || 'official.ramjanislam@gmail.com';
+  const contactEmail = (cfg && cfg.contact && cfg.contact.email) || 'developeramjan@gmail.com';
   const ownerName = (cfg && cfg.name) || 'developeramjan';
 
   const contactForm = document.getElementById('contactForm');

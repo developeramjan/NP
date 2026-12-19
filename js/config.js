@@ -137,7 +137,7 @@ window.PORTFOLIO_CONFIG = {
 
   // ✏️ Contact info & Social links (tomar asol email, phone, ar links boshao)
   contact: {
-    email: 'official.ramjanislam@gmail.com',
+    email: 'developeramjan@gmail.com',
     phone: '+8801517066887',
     location: 'Khulna, Bangladesh',
   },
